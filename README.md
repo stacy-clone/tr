@@ -1,4 +1,5 @@
 Name                Reg No
+
 Jerry Wendo         C026-01-2709/2025
 Weddy Kanana        C026-01-2669/2025
 Stacy Njeri         C026-01-0939/2025
@@ -6,13 +7,16 @@ Schyler Chartley    C026-01-0979/2025
 Bruce Kariti        C026-01-0969/2025
 
 THE PROBLEM
+
 The village dispensary has no proper system for prioritizing patients. Patients queue for long
 hours, sometimes 4 to 5 hours, without knowing when they will be seen. There is no standard
 way to decide who should be seen first, and the decision depends entirely on the nurse's
 memory and experience
 
 SOLUTION
+
 Predicate-Calculus Rules
+
 Rule 1: Children with fever need attention
 ∀x [(patient(x) ∧ child(x) ∧ has_symptom(x, fever)) -> high_priority(x)]
 A patient who is a child and has a fever is classified as high priority.
@@ -42,23 +46,29 @@ Rule 6 (continued): Emergency patients need attention
 Every emergency patient is identified as needing attention
 
 Applying the Rules to the Patients
+
 1.	John
+   
 John is a patient, is a child and has a fever. These facts satisfy Rule 1.
 Derived conclusion: high_priority(john) and needs_attention(john).
 
 2.	Mary
+
 Mary is a patient and has headache recorded as her medical condition. This satisfies Rule 5.
 Derived conclusion: low_priority(Mary).
 
 3.	Peter
+   
 Peter is a patient, is elderly and has difficulty breathing. This satisfies Rule 3. His breathing difficulty also satisfies Rule 4.
 Derived conclusion: high_priority(peter), emergency(peter) and needs_attention(peter).
 
 4.	Ann
+   
 Ann is a patient, is pregnant and has a high fever. These facts satisfy Rule 2.
 Derived conclusion: high_priority(Ann) and needs_attention(Ann).
 
 5.	James
+   
 James is an adult patient with cough and flu recorded. None of the supplied rules matches these facts.
 Derived conclusion: No priority classification is derived by the current rules.
 
