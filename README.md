@@ -21,7 +21,7 @@ SOLUTION
 
 Predicate-Calculus Rules
 
-Rule 1: Children with fever need attention
+# Rule 1: Children with fever need attention
 
 ∀x [(patient(x) ∧ child(x) ∧ has_symptom(x, fever)) -> high_priority(x)]
 
