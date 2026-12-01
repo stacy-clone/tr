@@ -42,7 +42,9 @@ emergency(X) :-
     
 low_priority(X) :-
     has_condition(X, headache).
+    
 needs_attention(X) :-
     high_priority(X).
+    
 needs_attention(X) :-
     emergency(X).
