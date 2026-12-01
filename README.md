@@ -10,7 +10,7 @@ Schyler Chartley   - C026-01-0979/2025
 
 Bruce Kariti   -     C026-01-0969/2025
 
-THE PROBLEM
+#THE PROBLEM
 
 The village dispensary has no proper system for prioritizing patients. Patients queue for long
 hours, sometimes 4 to 5 hours, without knowing when they will be seen. There is no standard
