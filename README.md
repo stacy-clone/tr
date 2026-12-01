@@ -12,10 +12,22 @@ Bruce Kariti   -     C026-01-0969/2025
 
 ## THE PROBLEM
 
-The village dispensary has no proper system for prioritizing patients. Patients queue for long
-hours, sometimes 4 to 5 hours, without knowing when they will be seen. There is no standard
-way to decide who should be seen first, and the decision depends entirely on the nurse's
-memory and experience
+Unlike big hospitals in towns, vilage dispensaries do not have triage systems, digital records, or enough staff to sort patients according to the urgency of their condition.As a result, patients are attended to on a first-come, first-served basis. This means that a patient with a minor headache may be treated before a child with severe malaria or a mother with high fever. Such delays have led to complications, unnecessary deaths, and increased pressure on the already overworked health worker.With the knowledge of Knowledge-Based Systems, it is now
+possible to capture the knowledge of an experienced nurse and store it in a computer system. The system can then reason like a nurse and help to sort patients quickly and correctly.
+
+The village dispensary has no proper system for prioritizing patients. Patients queue for long hours, sometimes 4 to 5 hours, without knowing when they will be seen. There is no standard way to decide who should be seen first, and the decision depends entirely on the nurse's memory and experience. Due to the same, this has caused:
+
+1. Long Waiting Time
+   
+2. Risk of Death for children under five and elderly
+   
+3. Nurse Burnout
+   
+4. Loss of Knowledge when nurse is transferred
+
+5. Inconsistent Decisions
+
+6. No proper record keeping
 
 ## SOLUTION
 
