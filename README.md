@@ -1,9 +1,13 @@
 Name                Reg No
 
 Jerry Wendo         C026-01-2709/2025
+
 Weddy Kanana        C026-01-2669/2025
+
 Stacy Njeri         C026-01-0939/2025
+
 Schyler Chartley    C026-01-0979/2025
+
 Bruce Kariti        C026-01-0969/2025
 
 THE PROBLEM
@@ -18,31 +22,45 @@ SOLUTION
 Predicate-Calculus Rules
 
 Rule 1: Children with fever need attention
+
 ∀x [(patient(x) ∧ child(x) ∧ has_symptom(x, fever)) -> high_priority(x)]
+
 A patient who is a child and has a fever is classified as high priority.
 
 Rule 2: Pregnant mothers with high fever need attention
+
 ∀x [(patient(x) ∧ pregnant(x) ∧ has_symptom(x, high_fever)) -> high_priority(x)]
+
 A pregnant patient with a high fever is classified as high priority.
 
 Rule 3: Elderly patients with breathing problems need attention
+
 ∀x [(patient(x) ∧ elderly(x) ∧ has_symptom(x, difficulty_breathing)) -> high_priority(x)]
+
 An elderly patient with difficulty breathing is classified as high priority.
 
 Rule 4: Patients with breathing difficulties are emergencies
+
 ∀x [(patient(x) ∧ has_symptom(x, difficulty_breathing)) -> emergency(x)]
+
 A patient with difficulty breathing is classified as an emergency.
 
 Rule 5: Patients with minor headaches
+
 ∀x [(patient(x) ∧ has_condition(x, headache)) -> low_priority(x)]
+
 A patient whose recorded condition is headache is classified as low priority, as specified in the supplied rules.
 
 Rule 6: High-priority patients need attention
+
 ∀x [high_priority(x) -> needs_attention(x)]
+
 Every high-priority patient is identified as needing attention.
 
 Rule 6 (continued): Emergency patients need attention
+
 ∀x [emergency(x) -> needs_attention(x)]
+
 Every emergency patient is identified as needing attention
 
 Applying the Rules to the Patients
